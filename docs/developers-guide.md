@@ -422,3 +422,5 @@ make -C dev-tools/cloud build-and-push-cloud-image
 
 
 > Preview proof marker: ELASTIC-001-POC-20260319-ecc8e746
+
+> Preview sync marker: ELASTIC-001-POC-20260319-sync
