@@ -420,3 +420,5 @@ For more advanced scenario you can build a custom docker image that you could us
 make -C dev-tools/cloud build-and-push-cloud-image
 ```
 
+
+> Preview proof marker: ELASTIC-001-POC-20260319-ecc8e746
